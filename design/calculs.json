@@ -1,0 +1,64 @@
+{
+ "empty_g": 1860,
+ "total_g": 2010,
+ "kit_estimate_g": 131,
+ "tw": 2.39,
+ "e_nom_wh": 121.0,
+ "e_usable_wh": 96.8,
+ "configs": [
+  {
+   "config": "Référence : Raspberry Pi 4",
+   "mass_g": 2010,
+   "tw": 2.39,
+   "p_motors_w": 304.1,
+   "p_total_w": 315.4,
+   "hover_min": 18.4,
+   "hover_min_low": 16.0,
+   "hover_min_high": 21.7,
+   "i_hover_a": 21.9
+  },
+  {
+   "config": "Option : Jetson Orin Nano",
+   "mass_g": 2080,
+   "tw": 2.31,
+   "p_motors_w": 320.1,
+   "p_total_w": 338.5,
+   "hover_min": 17.2,
+   "hover_min_low": 14.9,
+   "hover_min_high": 20.2,
+   "i_hover_a": 23.5
+  },
+  {
+   "config": "Option : Pi 4 + caméra HQ 35 mm",
+   "mass_g": 2115,
+   "tw": 2.27,
+   "p_motors_w": 328.2,
+   "p_total_w": 340.6,
+   "hover_min": 17.0,
+   "hover_min_low": 14.8,
+   "hover_min_high": 20.1,
+   "i_hover_a": 23.7
+  },
+  {
+   "config": "Sans charge (kit largué), Pi 4",
+   "mass_g": 1860,
+   "tw": 2.58,
+   "p_motors_w": 270.7,
+   "p_total_w": 282.0,
+   "hover_min": 20.6,
+   "hover_min_low": 17.9,
+   "hover_min_high": 24.2,
+   "i_hover_a": 19.6
+  }
+ ],
+ "budget_total_new": 1064.5,
+ "lent_value": 289.5,
+ "cost_lent60": 948.7,
+ "pts_lent60": 1.03,
+ "cost_lent100": 1064.5,
+ "pts_lent100": null,
+ "cost_lent100_one_battery": 959.5,
+ "pts_lent100_one_battery": 0.81,
+ "cost_lent60_one_battery": 888.7,
+ "pts_lent60_one_battery": 2.23
+}

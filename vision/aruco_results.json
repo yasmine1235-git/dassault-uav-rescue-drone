@@ -1,0 +1,134 @@
+[
+ {
+  "alt_m": 2,
+  "condition": "nominale",
+  "n": 150,
+  "detected": 150,
+  "rate": 100.0,
+  "marker_px": 347.2,
+  "err_med_cm": 0.1,
+  "err_p95_cm": 0.2,
+  "images_with_wrong_id": 0,
+  "t_ms_mean": 8.1
+ },
+ {
+  "alt_m": 2,
+  "condition": "dégradée",
+  "n": 150,
+  "detected": 131,
+  "rate": 87.3,
+  "marker_px": 342.8,
+  "err_med_cm": 0.3,
+  "err_p95_cm": 0.5,
+  "images_with_wrong_id": 0,
+  "t_ms_mean": 12.2
+ },
+ {
+  "alt_m": 5,
+  "condition": "nominale",
+  "n": 150,
+  "detected": 150,
+  "rate": 100.0,
+  "marker_px": 139.5,
+  "err_med_cm": 0.1,
+  "err_p95_cm": 0.2,
+  "images_with_wrong_id": 0,
+  "t_ms_mean": 13.3
+ },
+ {
+  "alt_m": 5,
+  "condition": "dégradée",
+  "n": 150,
+  "detected": 147,
+  "rate": 98.0,
+  "marker_px": 139.8,
+  "err_med_cm": 0.2,
+  "err_p95_cm": 0.3,
+  "images_with_wrong_id": 0,
+  "t_ms_mean": 14.4
+ },
+ {
+  "alt_m": 10,
+  "condition": "nominale",
+  "n": 150,
+  "detected": 150,
+  "rate": 100.0,
+  "marker_px": 69.5,
+  "err_med_cm": 0.1,
+  "err_p95_cm": 0.3,
+  "images_with_wrong_id": 0,
+  "t_ms_mean": 14.9
+ },
+ {
+  "alt_m": 10,
+  "condition": "dégradée",
+  "n": 150,
+  "detected": 148,
+  "rate": 98.7,
+  "marker_px": 69.7,
+  "err_med_cm": 0.4,
+  "err_p95_cm": 0.7,
+  "images_with_wrong_id": 0,
+  "t_ms_mean": 18.1
+ },
+ {
+  "alt_m": 10,
+  "condition": "sans marqueur",
+  "n": 150,
+  "false_positive_images": 0
+ },
+ {
+  "alt_m": 20,
+  "condition": "nominale",
+  "n": 150,
+  "detected": 150,
+  "rate": 100.0,
+  "marker_px": 34.8,
+  "err_med_cm": 0.2,
+  "err_p95_cm": 0.5,
+  "images_with_wrong_id": 0,
+  "t_ms_mean": 19.2
+ },
+ {
+  "alt_m": 20,
+  "condition": "dégradée",
+  "n": 150,
+  "detected": 119,
+  "rate": 79.3,
+  "marker_px": 35.0,
+  "err_med_cm": 0.3,
+  "err_p95_cm": 0.7,
+  "images_with_wrong_id": 0,
+  "t_ms_mean": 20.2
+ },
+ {
+  "alt_m": 30,
+  "condition": "nominale",
+  "n": 150,
+  "detected": 150,
+  "rate": 100.0,
+  "marker_px": 23.2,
+  "err_med_cm": 0.4,
+  "err_p95_cm": 0.7,
+  "images_with_wrong_id": 0,
+  "t_ms_mean": 19.2
+ },
+ {
+  "alt_m": 30,
+  "condition": "dégradée",
+  "n": 150,
+  "detected": 63,
+  "rate": 42.0,
+  "marker_px": 23.5,
+  "err_med_cm": 0.5,
+  "err_p95_cm": 0.8,
+  "images_with_wrong_id": 0,
+  "t_ms_mean": 15.0
+ },
+ {
+  "alt_m": 30,
+  "condition": "sans marqueur",
+  "n": 150,
+  "false_positive_images": 0
+ }
+]

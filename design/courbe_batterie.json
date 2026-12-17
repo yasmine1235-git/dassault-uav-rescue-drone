@@ -1,0 +1,45 @@
+{
+ "dry_mass_g": 1430,
+ "max_total_for_tw2_g": 2400.0,
+ "max_battery_for_tw2_g": 970.0,
+ "liion": [
+  {
+   "pack": "4S1P",
+   "mass_g": 300,
+   "e_wh": 60.5,
+   "hover_min": 11.4,
+   "total_g": 1730,
+   "tw": 2.77
+  },
+  {
+   "pack": "4S2P",
+   "mass_g": 580,
+   "e_wh": 121.0,
+   "hover_min": 18.4,
+   "total_g": 2010,
+   "tw": 2.39
+  },
+  {
+   "pack": "4S3P",
+   "mass_g": 860,
+   "e_wh": 181.4,
+   "hover_min": 22.9,
+   "total_g": 2290,
+   "tw": 2.1
+  }
+ ],
+ "lipo": {
+  "5000": {
+   "mass_g": 555,
+   "hover_min": 11.5
+  },
+  "8000": {
+   "mass_g": 870,
+   "hover_min": 14.8
+  }
+ },
+ "lipo_best": {
+  "cap": 10000,
+  "hover_min": 16.3
+ }
+}

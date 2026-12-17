@@ -1,0 +1,12 @@
+[
+ {
+  "pi": "sysid 1, composant 191, type 18",
+  "retour_declenche": true,
+  "delai_s": 5.3
+ },
+ {
+  "pi": "sysid 255, composant 190, type 6",
+  "retour_declenche": false,
+  "delai_s": null
+ }
+]

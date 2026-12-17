@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+onnx-env/
+runs/
+results/sitl_runs/
+resultats_hil/
+cad/out/
+*.onnx
+*.pt
+*.mp4
+.DS_Store

@@ -1,0 +1,21 @@
+machine,altitude,condition,resolution,images,detectees,taux_pct,temps_moyen_ms,temps_p95_ms
+Raspberry Pi 4 Model B Rev 1.5,02m,degradee,1456x1088,20,18,90.0,100.2,99.7
+Raspberry Pi 4 Model B Rev 1.5,02m,degradee,960x720,20,19,95.0,22.4,25.1
+Raspberry Pi 4 Model B Rev 1.5,02m,nominale,1456x1088,20,20,100.0,41.6,57.1
+Raspberry Pi 4 Model B Rev 1.5,02m,nominale,960x720,20,20,100.0,15.2,20.5
+Raspberry Pi 4 Model B Rev 1.5,05m,degradee,1456x1088,20,18,90.0,105.2,109.0
+Raspberry Pi 4 Model B Rev 1.5,05m,degradee,960x720,20,20,100.0,37.4,41.6
+Raspberry Pi 4 Model B Rev 1.5,05m,nominale,1456x1088,20,20,100.0,77.2,89.5
+Raspberry Pi 4 Model B Rev 1.5,05m,nominale,960x720,20,20,100.0,30.7,33.4
+Raspberry Pi 4 Model B Rev 1.5,10m,degradee,1456x1088,20,18,90.0,105.7,109.9
+Raspberry Pi 4 Model B Rev 1.5,10m,degradee,960x720,20,20,100.0,41.7,43.1
+Raspberry Pi 4 Model B Rev 1.5,10m,nominale,1456x1088,20,20,100.0,76.0,81.7
+Raspberry Pi 4 Model B Rev 1.5,10m,nominale,960x720,20,20,100.0,34.0,35.3
+Raspberry Pi 4 Model B Rev 1.5,20m,degradee,1456x1088,20,18,90.0,111.8,117.6
+Raspberry Pi 4 Model B Rev 1.5,20m,degradee,960x720,20,16,80.0,48.3,51.0
+Raspberry Pi 4 Model B Rev 1.5,20m,nominale,1456x1088,20,20,100.0,84.5,86.7
+Raspberry Pi 4 Model B Rev 1.5,20m,nominale,960x720,20,20,100.0,48.3,49.6
+Raspberry Pi 4 Model B Rev 1.5,30m,degradee,1456x1088,20,13,65.0,119.4,124.1
+Raspberry Pi 4 Model B Rev 1.5,30m,degradee,960x720,20,4,20.0,51.2,56.4
+Raspberry Pi 4 Model B Rev 1.5,30m,nominale,1456x1088,20,20,100.0,107.8,110.7
+Raspberry Pi 4 Model B Rev 1.5,30m,nominale,960x720,20,20,100.0,68.2,75.1

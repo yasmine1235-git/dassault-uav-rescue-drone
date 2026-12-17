@@ -1,0 +1,4 @@
+altitude_cible_m,hauteur_ardupilot_m,images,detectees,taux_pct,cote_marqueur_px,cote_attendu_px,hauteur_vision_m,temps_detection_ms,images_en_miroir
+4,4.0,20,20,100.0,185.5,174.2,3.75,40.7,0
+10,10.02,20,20,100.0,72.3,69.5,9.6,59.5,0
+20,20.02,20,20,100.0,35.5,34.8,19.55,89.0,0

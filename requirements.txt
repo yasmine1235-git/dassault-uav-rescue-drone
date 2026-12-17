@@ -1,0 +1,14 @@
+# Calculations, simulation scripts and figures (PC)
+numpy
+pandas
+matplotlib
+opencv-contrib-python   # cv2.aruco
+pymavlink               # MAVLink with ArduPilot SITL / the real flight controller
+
+# CAD (optional)
+cadquery
+
+# On the Raspberry Pi 4 (install there, in a venv with --system-site-packages)
+# onnxruntime
+# pyserial
+# gpiozero

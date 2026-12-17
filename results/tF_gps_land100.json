@@ -1,0 +1,16 @@
+[
+ {
+  "essai": "tF_gps_vent5_land100",
+  "vent_ms": 5,
+  "reaction_s": 8.2,
+  "derive_jusqu_au_sol_m": 14.5,
+  "duree_jusqu_au_sol_s": 25.6
+ },
+ {
+  "essai": "tF_gps_vent3_land100",
+  "vent_ms": 3,
+  "reaction_s": 8.1,
+  "derive_jusqu_au_sol_m": 7.0,
+  "duree_jusqu_au_sol_s": 24.7
+ }
+]
